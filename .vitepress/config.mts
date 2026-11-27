@@ -7,7 +7,6 @@ export default defineConfig({
   srcDir: '.',
   srcExclude: ['README.md'],
   cleanUrls: true,
-  lastUpdated: true,
 
   head: [
     ['link', { rel: 'icon', type: 'image/svg+xml', href: '/images/EUERWerkLogo.svg' }],
