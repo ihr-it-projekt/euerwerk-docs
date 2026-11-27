@@ -1,0 +1,148 @@
+/**
+ * EÜRwerk Design System für VitePress
+ * Abgeleitet aus D:\Buchhaltung\src\routes\layout.css, landing\style.css und EUERWerkLogo.svg.
+ * Neutral = Slate, Primär = EÜRwerk Blau (#004b87) & Smaragd (#059669 / #1b7340),
+ * App-Akzent = Indigo (#4f46e5), Warnung = Amber (#f59e0b), Gefahr/Storno = Rose (#e11d48).
+ */
+
+:root {
+  --vp-font-family-base: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial,
+    sans-serif;
+
+  /* EÜRwerk Marken- & Akzentfarben (Hell) */
+  --vp-c-brand-1: #004b87;
+  --vp-c-brand-2: #047857;
+  --vp-c-brand-3: #059669;
+  --vp-c-brand-soft: rgba(5, 150, 105, 0.12);
+
+  /* Flächen & Kontraste (Slate) */
+  --vp-c-bg: #f8fafc;
+  --vp-c-bg-alt: #ffffff;
+  --vp-c-bg-elv: #ffffff;
+  --vp-c-bg-soft: #f1f5f9;
+
+  --vp-c-border: #e2e8f0;
+  --vp-c-divider: #e2e8f0;
+  --vp-c-gutter: #e2e8f0;
+
+  --vp-c-text-1: #0f172a;
+  --vp-c-text-2: #475569;
+  --vp-c-text-3: #64748b;
+
+  /* Status-Container im Buchhaltungs-Farbsystem */
+  --vp-custom-block-tip-border: #a7f3d0;
+  --vp-custom-block-tip-text: #065f46;
+  --vp-custom-block-tip-bg: #ecfdf5;
+
+  --vp-custom-block-info-border: #c7d2fe;
+  --vp-custom-block-info-text: #3730a3;
+  --vp-custom-block-info-bg: #eef2ff;
+
+  --vp-custom-block-warning-border: #fde68a;
+  --vp-custom-block-warning-text: #92400e;
+  --vp-custom-block-warning-bg: #fffbeb;
+
+  --vp-custom-block-danger-border: #fecdd3;
+  --vp-custom-block-danger-text: #9f1239;
+  --vp-custom-block-danger-bg: #fff1f2;
+
+  /* Hero-Verlauf */
+  --vp-home-hero-name-color: transparent;
+  --vp-home-hero-name-background: linear-gradient(120deg, #004b87 20%, #1b7340 85%);
+  --vp-home-hero-image-background-image: radial-gradient(
+    circle,
+    rgba(0, 75, 135, 0.16) 0%,
+    rgba(27, 115, 64, 0.14) 48%,
+    rgba(245, 158, 11, 0.06) 75%,
+    transparent 100%
+  );
+  --vp-home-hero-image-filter: blur(44px);
+
+  /* Buttons */
+  --vp-button-brand-border: transparent;
+  --vp-button-brand-text: #ffffff;
+  --vp-button-brand-bg: #004b87;
+  --vp-button-brand-hover-border: transparent;
+  --vp-button-brand-hover-text: #ffffff;
+  --vp-button-brand-hover-bg: #0369a1;
+  --vp-button-brand-active-bg: #075985;
+}
+
+.dark {
+  /* EÜRwerk Marken- & Akzentfarben (Dunkel, WCAG AA) */
+  --vp-c-brand-1: #34d399;
+  --vp-c-brand-2: #6ee7b7;
+  --vp-c-brand-3: #10b981;
+  --vp-c-brand-soft: rgba(52, 211, 153, 0.16);
+
+  --vp-c-bg: #020617;
+  --vp-c-bg-alt: #0f172a;
+  --vp-c-bg-elv: #0f172a;
+  --vp-c-bg-soft: #1e293b;
+
+  --vp-c-border: #334155;
+  --vp-c-divider: #1e293b;
+  --vp-c-gutter: #1e293b;
+
+  --vp-c-text-1: #f1f5f9;
+  --vp-c-text-2: #cbd5e1;
+  --vp-c-text-3: #94a3b8;
+
+  --vp-custom-block-tip-border: #065f46;
+  --vp-custom-block-tip-text: #6ee7b7;
+  --vp-custom-block-tip-bg: #022c22;
+
+  --vp-custom-block-info-border: #3730a3;
+  --vp-custom-block-info-text: #c7d2fe;
+  --vp-custom-block-info-bg: #1e1b4b;
+
+  --vp-custom-block-warning-border: #92400e;
+  --vp-custom-block-warning-text: #fcd34d;
+  --vp-custom-block-warning-bg: #451a03;
+
+  --vp-custom-block-danger-border: #9f1239;
+  --vp-custom-block-danger-text: #fda4af;
+  --vp-custom-block-danger-bg: #4c0519;
+
+  --vp-home-hero-name-background: linear-gradient(120deg, #38bdf8 15%, #34d399 85%);
+
+  --vp-button-brand-text: #022c22;
+  --vp-button-brand-bg: #34d399;
+  --vp-button-brand-hover-text: #022c22;
+  --vp-button-brand-hover-bg: #6ee7b7;
+}
+
+/* EÜRwerk-Logo in der Navigationsleiste klar skalieren */
+.VPNavBarTitle .logo {
+  height: 36px;
+  width: auto;
+}
+
+/* Abgerundete Karten analog zur EÜRwerk-UI */
+.VPFeature {
+  border-radius: 14px !important;
+  border: 1px solid var(--vp-c-border) !important;
+  background-color: var(--vp-c-bg-alt) !important;
+  transition: border-color 0.2s ease, transform 0.2s ease;
+}
+
+.VPFeature:hover {
+  border-color: var(--vp-c-brand-3) !important;
+  transform: translateY(-2px);
+}
+
+/* Gesetzes-Referenzboxen */
+.vp-doc .legal-box {
+  margin: 1.25rem 0;
+  padding: 1rem 1.25rem;
+  border-left: 4px solid var(--vp-c-brand-1);
+  border-radius: 0 10px 10px 0;
+  background-color: var(--vp-c-bg-alt);
+  border-top: 1px solid var(--vp-c-border);
+  border-right: 1px solid var(--vp-c-border);
+  border-bottom: 1px solid var(--vp-c-border);
+}
+
+.vp-doc .legal-box strong {
+  color: var(--vp-c-brand-1);
+}
