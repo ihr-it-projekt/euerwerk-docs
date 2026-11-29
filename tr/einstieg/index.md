@@ -25,7 +25,7 @@
 
 - **Satış & E-Fatura**: Teklifler, siparişler, irsaliyeler, ZUGFeRD 2.2 ve XRechnung destekli faturalar, alacak dekontları ve ihtar yönetimi.
 - **Belgeler & Demirbaşlar**: OCR metin tanımalı dijital belge yükleme, SHA-256 mükerrer belge kontrolü ve duran varlık muhasebesi (AfA, GWG, Anlage AVEÜR).
-- **Bankacılık & Ödemeler**: PSD2 hesap sorgulama (finAPI), CSV/PayPal içe aktarımı, otomatik ödeme eşleştirme, SEPA dışa aktarımı ve kasa defteri.
+- **Bankacılık & Ödemeler**: PSD2 hesap sorgulama (finAPI – şu anda henüz aktif değil), CSV/PayPal içe aktarımı, otomatik ödeme eşleştirme, SEPA dışa aktarımı ve kasa defteri.
 - **Vergiler & Raporlar**: Anlage EÜR, ELSTER (ERiC) üzerinden UStVA gönderimi, BWA, DATEV dışa aktarımı ve Controlling analizleri.
 
 ## İlgili Sayfalar

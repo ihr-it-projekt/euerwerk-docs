@@ -16,7 +16,7 @@ EÜRwerk sammelt alle offenen, noch nicht bezahlten Eingangsbelege mit hinterleg
 
 Für einzelne oder gesammelte Überweisungen (`/payments/new`):
 - **SEPA-XML-Export (`pain.001.001.09`)**: Laden Sie die standardisierte XML-Sammelüberweisung herunter und reichen Sie sie direkt in Ihrem Online-Banking ein.
-- **Direkte Zahlungseinleitung (PSD2 / finAPI)**: Sofern für Ihr Bankkonto aktiviert, stoßen Sie die Überweisung direkt aus EÜRwerk an und geben sie per TAN/App bei Ihrer Bank frei.
+- **Direkte Zahlungseinleitung (PSD2 / finAPI – aktuell noch nicht aktiv)**: Die direkte Überweisungsauslösung über **finAPI** ist derzeit noch nicht freigeschaltet. Nutzen Sie bis dahin bitte den oben genannten **SEPA-XML-Export (`pain.001`)** für Ihr Online-Banking.
 
 ## 3. SEPA-Lastschriften (`pain.008`)
 

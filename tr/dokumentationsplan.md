@@ -38,7 +38,7 @@ Bu sayfa, **EÜRwerk Dokümantasyonu** kapsamındaki tüm modüllerin ve ilgili 
 
 | Konu | Durum | İlgili Yasal Dayanaklar |
 | :--- | :---: | :--- |
-| [Banka Hesapları, PSD2 (finAPI) & İçe Aktarma](/tr/banking/bankkonten-import) | ✅ | [§ 146 Abs. 1 AO](https://www.gesetze-im-internet.de/ao_1977/__146.html), [ZAG (PSD2)](https://www.gesetze-im-internet.de/zag_2018/) |
+| [Banka Hesapları, PSD2 (finAPI – şu anda henüz aktif değil) & İçe Aktarma](/tr/banking/bankkonten-import) | ✅ | [§ 146 Abs. 1 AO](https://www.gesetze-im-internet.de/ao_1977/__146.html), [ZAG (PSD2)](https://www.gesetze-im-internet.de/zag_2018/) |
 | [Ödeme Eşleştirme, Kısmi Ödemeler & Skonto](/tr/banking/zahlungsabgleich) | ✅ | [§ 11 EStG](https://www.gesetze-im-internet.de/estg/__11.html), [§ 17 UStG](https://www.gesetze-im-internet.de/ustg_1980/__17.html) |
 | [Ödeme Önerileri & SEPA (`pain.001` / `pain.008`)](/tr/banking/sepa-zahlungen) | ✅ | [SEPA-VO (EU) 260/2012](https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32012R0260), [§§ 675f ff. BGB](https://www.gesetze-im-internet.de/bgb/__675f.html) |
 | [Kasa Defteri & Nakit Yönetimi](/tr/banking/kassenbuch) | ✅ | [§ 146 AO](https://www.gesetze-im-internet.de/ao_1977/__146.html), [§ 146a AO](https://www.gesetze-im-internet.de/ao_1977/__146a.html), [§ 146b AO](https://www.gesetze-im-internet.de/ao_1977/__146b.html) |

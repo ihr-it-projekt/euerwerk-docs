@@ -33,7 +33,7 @@ features:
     linkText: Belgeler & Demirbaşlar
   - icon: 🏦
     title: Bankacılık & Ödeme İşlemleri
-    details: finAPI üzerinden PSD2 banka bağlantısı, CSV ve PayPal içe aktarımı, otomatik ödeme eşleştirme, SEPA dışa aktarımı ve kasa defteri.
+    details: finAPI üzerinden PSD2 banka bağlantısı (şu anda henüz aktif değil), CSV ve PayPal içe aktarımı, otomatik ödeme eşleştirme, SEPA dışa aktarımı ve kasa defteri.
     link: /tr/banking/bankkonten-import
     linkText: Bankacılığı kur
   - icon: 🏛️

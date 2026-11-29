@@ -11,8 +11,13 @@
 
 ## Unterstützte Wege zur Kontodaten-Erfassung
 
-### 1. Direkte PSD2-Bankanbindung über finAPI
-- **Regulierte Schnittstelle**: Der Kontozugriff erfolgt über die BaFin-regulierte PSD2-Schnittstelle via **finAPI** mit starker Kundenauthentifizierung (SCA / 2FA bei Ihrer Bank).
+### 1. Direkte PSD2-Bankanbindung über finAPI *(aktuell noch nicht aktiv)*
+
+::: warning Hinweis: finAPI derzeit noch nicht freigeschaltet
+Die direkte PSD2-Bankanbindung über **finAPI** ist in EÜRwerk technisch vorbereitet, aber **aktuell noch nicht aktiv**. Nutzen Sie bis zur Freischaltung bitte den **CSV-Kontoauszug-Import** oder den **PayPal-Import** (siehe unten).
+:::
+
+- **Regulierte Schnittstelle**: Der Kontozugriff erfolgt nach Aktivierung über die BaFin-regulierte PSD2-Schnittstelle via **finAPI** mit starker Kundenauthentifizierung (SCA / 2FA bei Ihrer Bank).
 - **Sicherheit**: EÜRwerk speichert niemals Ihre Online-Banking-PIN. Zugangs-Tokens werden verschlüsselt (AES-256-GCM) abgelegt.
 - **Automatischer Abruf**: Neue Umsätze werden regelmäßig synchronisiert und auf Duplikate geprüft.
 

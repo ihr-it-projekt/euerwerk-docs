@@ -11,8 +11,13 @@ In the **Banking** section (`/banking`), you connect your business accounts to E
 
 ## Supported Methods for Importing Bank Data
 
-### 1. Direct PSD2 Bank Connection via finAPI
-- **Regulated interface**: Account access takes place via the BaFin-regulated PSD2 interface through **finAPI** with Strong Customer Authentication (SCA / 2FA at your bank).
+### 1. Direct PSD2 Bank Connection via finAPI *(currently not yet active)*
+
+::: warning Note: finAPI is not yet enabled
+The direct PSD2 bank connection via **finAPI** is technically prepared in EÜRwerk, but is **currently not yet active**. Until activation, please use the **CSV bank statement import** or **PayPal import** (see below).
+:::
+
+- **Regulated interface**: Once activated, account access takes place via the BaFin-regulated PSD2 interface through **finAPI** with Strong Customer Authentication (SCA / 2FA at your bank).
 - **Security**: EÜRwerk never stores your online banking PIN. Access tokens are stored encrypted (AES-256-GCM).
 - **Automatic retrieval**: New transactions are synchronized regularly and checked for duplicates.
 

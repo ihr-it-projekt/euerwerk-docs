@@ -16,7 +16,7 @@ EÜRwerk collects all open, unpaid incoming vouchers with a stored supplier IBAN
 
 For single or batch credit transfers (`/payments/new`):
 - **SEPA XML export (`pain.001.001.09`)**: Download the standardized XML batch transfer file and upload it directly to your online banking portal.
-- **Direct payment initiation (PSD2 / finAPI)**: If enabled for your bank account, initiate the transfer directly from EÜRwerk and authorize it via TAN/app with your bank.
+- **Direct payment initiation (PSD2 / finAPI – currently not yet active)**: Direct payment initiation via **finAPI** is currently not yet enabled. Until then, please use the **SEPA XML export (`pain.001`)** above for your online banking portal.
 
 ## 3. SEPA Direct Debits (`pain.008`)
 

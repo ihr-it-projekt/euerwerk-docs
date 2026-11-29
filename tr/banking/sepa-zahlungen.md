@@ -16,7 +16,7 @@ EÜRwerk, tedarikçi IBAN'ı kayıtlı tüm açık ve ödenmemiş gelen belgeler
 
 Tekil veya toplu havaleler için (`/payments/new`):
 - **SEPA-XML Dışa Aktarımı (`pain.001.001.09`)**: Standartlaştırılmış toplu havale XML dosyasını indirin ve doğrudan çevrimiçi bankacılık sisteminize yükleyin.
-- **Doğrudan Ödeme Başlatma (PSD2 / finAPI)**: Banka hesabınız için etkinse havale talimatını doğrudan EÜRwerk içinden başlatın ve bankanızda TAN/uygulama ile onaylayın.
+- **Doğrudan Ödeme Başlatma (PSD2 / finAPI – şu anda henüz aktif değil)**: **finAPI** üzerinden doğrudan havale başlatma özelliği şu anda henüz etkinleştirilmemiştir. Bu zamana kadar lütfen internet bankacılığınız için yukarıdaki **SEPA XML dışa aktarımını (`pain.001`)** kullanın.
 
 ## 3. SEPA Otomatik Ödeme Talimatları (`pain.008`)
 

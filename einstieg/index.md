@@ -25,7 +25,7 @@ Sollte Ihr Unternehmen buchführungspflichtig werden oder freiwillig bilanzieren
 
 - **Verkauf & E-Rechnung**: Angebote, Aufträge, Lieferscheine, Rechnungen mit ZUGFeRD 2.2 & XRechnung, Gutschriften und Mahnwesen.
 - **Belege & Anlagen**: Digitaler Beleg-Upload mit OCR-Extraktion, SHA-256-Duplikaterkennung und Anlagenbuchhaltung (AfA, GWG, Anlage AVEÜR).
-- **Banking & Zahlungen**: PSD2-Kontoabruf (finAPI), CSV-/PayPal-Import, automatischer Zahlungsabgleich, SEPA-Export und Kassenbuch.
+- **Banking & Zahlungen**: PSD2-Kontoabruf (finAPI – aktuell noch nicht aktiv), CSV-/PayPal-Import, automatischer Zahlungsabgleich, SEPA-Export und Kassenbuch.
 - **Steuern & Berichte**: Anlage EÜR, UStVA-Übermittlung via ELSTER (ERiC), BWA, DATEV-Export und Controlling-Auswertungen.
 
 ## Weiterführende Seiten

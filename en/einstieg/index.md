@@ -25,7 +25,7 @@ Should your business become subject to balance-sheet accounting or prepare balan
 
 - **Sales & E-Invoicing**: Quotes, orders, delivery notes, invoices with ZUGFeRD 2.2 & XRechnung, credit notes, and dunning.
 - **Vouchers & Fixed Assets**: Digital voucher upload with OCR extraction, SHA-256 duplicate detection, and fixed asset accounting (AfA, GWG, Anlage AVEÜR).
-- **Banking & Payments**: PSD2 bank retrieval (finAPI), CSV/PayPal import, automatic payment reconciliation, SEPA export, and cash book.
+- **Banking & Payments**: PSD2 bank retrieval (finAPI – currently not yet active), CSV/PayPal import, automatic payment reconciliation, SEPA export, and cash book.
 - **Taxes & Reports**: Anlage EÜR, UStVA transmission via ELSTER (ERiC), BWA, DATEV export, and controlling analytics.
 
 ## Further Reading

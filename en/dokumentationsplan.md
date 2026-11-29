@@ -38,7 +38,7 @@ This page provides a complete overview of all modules in the **EÜRwerk Document
 
 | Topic | Status | Relevant Legal Foundations |
 | :--- | :---: | :--- |
-| [Bank Accounts, PSD2 (finAPI) & Import](/en/banking/bankkonten-import) | ✅ | [§ 146 Abs. 1 AO](https://www.gesetze-im-internet.de/ao_1977/__146.html), [ZAG (PSD2)](https://www.gesetze-im-internet.de/zag_2018/) |
+| [Bank Accounts, PSD2 (finAPI – currently not yet active) & Import](/en/banking/bankkonten-import) | ✅ | [§ 146 Abs. 1 AO](https://www.gesetze-im-internet.de/ao_1977/__146.html), [ZAG (PSD2)](https://www.gesetze-im-internet.de/zag_2018/) |
 | [Payment Reconciliation, Partial Payments & Cash Discount](/en/banking/zahlungsabgleich) | ✅ | [§ 11 EStG](https://www.gesetze-im-internet.de/estg/__11.html), [§ 17 UStG](https://www.gesetze-im-internet.de/ustg_1980/__17.html) |
 | [Payment Proposals & SEPA (`pain.001` / `pain.008`)](/en/banking/sepa-zahlungen) | ✅ | [SEPA Regulation (EU) 260/2012](https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32012R0260), [§§ 675f ff. BGB](https://www.gesetze-im-internet.de/bgb/__675f.html) |
 | [Cash Book & Cash Management](/en/banking/kassenbuch) | ✅ | [§ 146 AO](https://www.gesetze-im-internet.de/ao_1977/__146.html), [§ 146a AO](https://www.gesetze-im-internet.de/ao_1977/__146a.html), [§ 146b AO](https://www.gesetze-im-internet.de/ao_1977/__146b.html) |

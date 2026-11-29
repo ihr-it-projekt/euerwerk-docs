@@ -33,7 +33,7 @@ features:
     linkText: Belege & Anlagen
   - icon: 🏦
     title: Banking & Zahlungsverkehr
-    details: PSD2-Bankanbindung über finAPI, CSV- und PayPal-Import, automatischer Zahlungsabgleich, SEPA-Export und Kassenbuch.
+    details: PSD2-Bankanbindung über finAPI (aktuell noch nicht aktiv), CSV- und PayPal-Import, automatischer Zahlungsabgleich, SEPA-Export und Kassenbuch.
     link: /banking/bankkonten-import
     linkText: Banking einrichten
   - icon: 🏛️

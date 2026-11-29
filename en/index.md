@@ -33,7 +33,7 @@ features:
     linkText: Vouchers & Assets
   - icon: 🏦
     title: Banking & Payments
-    details: PSD2 bank connection via finAPI, CSV and PayPal import, automatic payment reconciliation, SEPA export, and cash book.
+    details: PSD2 bank connection via finAPI (currently not yet active), CSV and PayPal import, automatic payment reconciliation, SEPA export, and cash book.
     link: /en/banking/bankkonten-import
     linkText: Set Up Banking
   - icon: 🏛️

@@ -11,8 +11,13 @@
 
 ## Hesap Verilerini Aktarmanın Desteklenen Yolları
 
-### 1. finAPI Üzerinden Doğrudan PSD2 Banka Bağlantısı
-- **Denetlenen arayüz**: Hesap erişimi, bankanız nezdinde güçlü müşteri kimlik doğrulaması (SCA / 2FA) ile BaFin denetimindeki PSD2 arayüzü (**finAPI**) üzerinden gerçekleşir.
+### 1. finAPI Üzerinden Doğrudan PSD2 Banka Bağlantısı *(şu anda henüz aktif değil)*
+
+::: warning Uyarı: finAPI henüz etkinleştirilmedi
+**finAPI** üzerinden doğrudan PSD2 banka bağlantısı EÜRwerk içinde teknik olarak hazırlanmıştır ancak **şu anda henüz aktif değildir**. Etkinleştirilene kadar lütfen aşağıdaki **CSV hesap özeti içe aktarma** veya **PayPal içe aktarma** seçeneklerini kullanın.
+:::
+
+- **Denetlenen arayüz**: Etkinleştirildikten sonra hesap erişimi, bankanız nezdinde güçlü müşteri kimlik doğrulaması (SCA / 2FA) ile BaFin denetimindeki PSD2 arayüzü (**finAPI**) üzerinden gerçekleşir.
 - **Güvenlik**: EÜRwerk çevrimiçi bankacılık PIN'inizi asla saklamaz. Erişim belirteçleri (token) şifreli (AES-256-GCM) olarak tutulur.
 - **Otomatik çekim**: Yeni hareketler düzenli olarak senkronize edilir ve mükerrer kayıt kontrolünden geçirilir.
 
