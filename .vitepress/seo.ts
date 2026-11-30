@@ -79,8 +79,12 @@ export const extractPageDescription = (srcDir: string, relativePath: string): st
   return cleaned.length >= 25 ? truncateDescription(cleaned) : null;
 };
 
-/** Ergänzt fehlende `description`-Metadaten pro Seite automatisch aus dem Seiteninhalt. */
+/** Ergänzt fehlende `description`-Metadaten pro Seite automatisch aus dem Seiteninhalt sowie `lastUpdated` aus dem Datei-Zeitstempel (ohne `git`-Abhängigkeit im Docker-Build). */
 export const applyAutoDescription = (pageData: PageData, srcDir: string): void => {
+  const filePath = path.join(srcDir, pageData.relativePath);
+  if (!pageData.lastUpdated && fs.existsSync(filePath)) {
+    pageData.lastUpdated = fs.statSync(filePath).mtimeMs;
+  }
   if (pageData.frontmatter.description) return;
   if (pageData.frontmatter.layout === 'home') {
     const tagline = typeof pageData.frontmatter.hero?.tagline === 'string' ? pageData.frontmatter.hero.tagline : '';

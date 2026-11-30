@@ -3,7 +3,7 @@ import { fileURLToPath } from 'node:url';
 import { defineConfig } from 'vitepress';
 import lightbox from 'vitepress-plugin-lightbox';
 import llmstxt, { copyOrDownloadAsMarkdownButtons } from 'vitepress-plugin-llms';
-import { applyAutoDescription, buildDocsSeoHead, DOCS_HOSTNAME } from './seo';
+import { applyAutoDescription, buildDocsSeoHead, DOCS_HOSTNAME } from './seo.ts';
 
 const DOCS_ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 
@@ -12,7 +12,6 @@ export default defineConfig({
   srcDir: '.',
   srcExclude: ['README.md'],
   cleanUrls: true,
-  lastUpdated: true,
 
   sitemap: {
     hostname: DOCS_HOSTNAME,
