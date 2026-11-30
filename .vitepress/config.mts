@@ -1,15 +1,35 @@
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
 import { defineConfig } from 'vitepress';
 import lightbox from 'vitepress-plugin-lightbox';
 import llmstxt, { copyOrDownloadAsMarkdownButtons } from 'vitepress-plugin-llms';
+import { applyAutoDescription, buildDocsSeoHead, DOCS_HOSTNAME } from './seo';
+
+const DOCS_ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 
 export default defineConfig({
   title: 'EÜRwerk Dokumentation',
   srcDir: '.',
   srcExclude: ['README.md'],
   cleanUrls: true,
+  lastUpdated: true,
+
+  sitemap: {
+    hostname: DOCS_HOSTNAME,
+  },
+
+  transformPageData(pageData) {
+    applyAutoDescription(pageData, DOCS_ROOT);
+  },
+
+  transformHead(context) {
+    return buildDocsSeoHead(context, DOCS_ROOT);
+  },
 
   head: [
     ['link', { rel: 'icon', type: 'image/svg+xml', href: '/images/EUERWerkLogo.svg' }],
+    ['link', { rel: 'icon', type: 'image/png', sizes: '48x48', href: '/favicon.png' }],
+    ['link', { rel: 'apple-touch-icon', sizes: '180x180', href: '/apple-touch-icon.png' }],
     ['meta', { name: 'theme-color', content: '#004b87' }],
   ],
 
