@@ -32,3 +32,7 @@ Durch das Wachstumschancengesetz ist die **E-Rechnung** im inländischen Geschä
 Laden Sie eingehende ZUGFeRD-PDFs oder XRechnung-XML-Dateien einfach im Bereich **Belege** (`/vouchers/new`) hoch:
 - EÜRwerk erkennt das strukturierte XML automatisch, extrahiert alle Kopf-, Positions- und Steuerdaten fehlerfrei ohne OCR-Verlust und rendert eine menschenlesbare Ansicht im integrierten **E-Rechnungs-Viewer**.
 - Die Original-XML-Datei wird unverändert im Objektspeicher aufbewahrt ([§ 147 Abs. 1 AO](https://www.gesetze-im-internet.de/ao_1977/__147.html)).
+
+::: tip Produktübersicht
+Alle Vorteile und Formate im Überblick: [Rechnungsprogramm & E-Rechnung (ZUGFeRD / XRechnung)](https://app.euerwerk.net/funktionen/e-rechnung).
+:::

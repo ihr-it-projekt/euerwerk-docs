@@ -44,3 +44,7 @@ Jede sicherheits- und buchungsrelevante Aktion (Erstellen, Festschreiben, Zahlun
 - **6 Jahre**: Empfangene und abgesandte Handels- oder Geschäftsbriefe (z. B. Angebote, Auftragsbestätigungen).
 
 Die Frist beginnt jeweils mit dem Schluss des Kalenderjahres, in dem das Dokument entstanden ist.
+
+::: tip Produktübersicht
+Entdecken Sie alle Funktionen von EÜRwerk im Überblick unter [EÜRwerk Funktionen](https://app.euerwerk.net/funktionen) und [Buchhaltung für Kleinunternehmer (§ 19 UStG)](https://app.euerwerk.net/funktionen/kleinunternehmer).
+:::

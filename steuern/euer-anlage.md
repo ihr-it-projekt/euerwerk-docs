@@ -26,3 +26,7 @@ Die Anlage EÜR muss grundsätzlich **elektronisch nach amtlich vorgeschriebenem
 2. **Zeilenprüfung**: Jede amtliche EÜR-Kennzahl lässt sich per Klick bis auf die zugrunde liegenden Einzelbuchungen (Rechnungen, Belege, Abschreibungen) aufschlüsseln.
 3. **Anlage AVEÜR**: Das zugehörige Anlageverzeichnis wird unter `/tax/aveuer` automatisch aus dem [Anlagevermögen](/belege/anlagevermoegen-afa) erzeugt.
 4. **Export / Übermittlung**: Export als strukturierter Bericht für Ihren Steuerberater oder direkte Vorbereitung für ELSTER.
+
+::: tip Produktübersicht
+Mehr zur automatischen EÜR-Erstellung finden Sie auf der Produktseite [EÜR Software online (EÜRwerk)](https://app.euerwerk.net/funktionen/euer-software).
+:::

@@ -30,3 +30,7 @@ Für jede hochgeladene Datei berechnet EÜRwerk eine kryptografische **SHA-256-P
 ## Beleg festschreiben
 
 Nach Prüfung von Betrag, Buchungskategorie (SKR03/SKR04), Steuersatz (inkl. Reverse Charge nach [§ 13b UStG](https://www.gesetze-im-internet.de/ustg_1980/__13b.html)) und Kostenstelle wird der Beleg festgeschrieben und unveränderlich im Objektspeicher archiviert.
+
+::: tip Produktübersicht
+Erfahren Sie mehr auf der Produktseite [GoBD-konforme Belegerfassung mit OCR & Kassenbuch](https://app.euerwerk.net/funktionen/belegerfassung-gobd).
+:::

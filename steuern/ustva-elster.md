@@ -30,3 +30,7 @@ Der Voranmeldezeitraum richtet sich nach der Zahllast des vorangegangenen Kalend
 1. **Vorschau & Plausibilitätsprüfung**: EÜRwerk aggregiert alle steuerrelevanten Buchungen in die amtlichen UStVA-Kennzahlen (u. a. KZ 81 für 19 %, KZ 86 für 7 %, KZ 66 für Vorsteuer, KZ 46/47 für Reverse Charge).
 2. **Testübermittlung**: Vor dem produktiven Versand können Sie eine Validierung über den offiziellen **ERiC-Worker** (ELSTER Rich Client der Finanzverwaltung) durchführen.
 3. **Echtübermittlung & Übertragungsprotokoll**: Nach erfolgreicher Übermittlung wird das amtliche Übertragungsprotokoll inklusive Transferticket GoBD-konform archiviert.
+
+::: tip Produktübersicht
+Mehr zur direkten ERiC-Anbindung und dem DATEV-Export finden Sie unter [ELSTER UStVA, EÜR & DATEV-Export](https://app.euerwerk.net/funktionen/elster-datev).
+:::

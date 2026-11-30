@@ -158,7 +158,7 @@ export const buildDocsSeoHead = (context: TransformContext, srcDir: string): Hea
     '@type': 'Organization',
     '@id': `${DOCS_HOSTNAME}/#organization`,
     name: 'EÜRwerk',
-    url: 'https://euerwerk.de/',
+    url: 'https://app.euerwerk.net/',
     logo: `${DOCS_HOSTNAME}/images/EUERWerkLogo.svg`,
   };
 
