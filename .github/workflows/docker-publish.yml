@@ -39,3 +39,19 @@ jobs:
           tags: ${{ env.REGISTRY }}/${{ env.IMAGE_NAME }}:latest
           cache-from: type=gha
           cache-to: type=gha,mode=max
+
+      - name: Ping IndexNow for docs.euerwerk.net
+        continue-on-error: true
+        run: |
+          node -e '
+            const key = "euerwerk-indexnow-2026-8f4a9c2e1b7d";
+            const origin = "https://docs.euerwerk.net";
+            const xml = await (await fetch(`${origin}/sitemap.xml`)).text();
+            const urlList = [...xml.matchAll(/<loc>(https?:\/\/[^<]+)<\/loc>/g)].map((m) => m[1]);
+            const res = await fetch("https://api.indexnow.org/indexnow", {
+              method: "POST",
+              headers: { "Content-Type": "application/json; charset=utf-8" },
+              body: JSON.stringify({ host: "docs.euerwerk.net", key, keyLocation: `${origin}/${key}.txt`, urlList })
+            });
+            console.log(`IndexNow docs.euerwerk.net: ${urlList.length} URLs -> HTTP ${res.status}`);
+          '
